@@ -137,7 +137,7 @@ BCA Student | Kotlin Developer | Android Development Learner
 ![Add Note Screen](screenshort/add-note-screen.png)
 
 ### Update Note Screen
-![Update Note Screen](screenshort/update-note-screen.png)
+![Update Note Screen](screenshort/add-note-screen-update-mode.png)
 
 ---
 
