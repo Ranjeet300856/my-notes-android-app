@@ -131,13 +131,13 @@ BCA Student | Kotlin Developer | Android Development Learner
 ## 📱 App Screenshots
 
 ### Home Screen
-![Home Screen](screenshot/home-screen.png)
+![Home Screen](screenshort/home-screen.png)
 
 ### Add Note Screen
-![Add Note Screen](screenshot/add-note-screen.png)
+![Add Note Screen](screenshort/add-note-screen.png)
 
 ### Update Note Screen
-![Update Note Screen](screenshot/update-note-screen.png)
+![Update Note Screen](screenshort/update-note-screen.png)
 
 ---
 
