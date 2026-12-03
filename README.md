@@ -128,6 +128,17 @@ BCA Student | Kotlin Developer | Android Development Learner
 
 - GitHub: [@Ranjeet300856](https://github.com/Ranjeet300856)
 
+## 📱 App Screenshots
+
+### Home Screen
+![Home Screen](screenshots/home-screen.png)
+
+### Add Note Screen
+![Add Note Screen](screenshots/add-note-screen.png)
+
+### Update Note Screen
+![Update Note Screen](screenshots/update-note-screen.png)
+
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
