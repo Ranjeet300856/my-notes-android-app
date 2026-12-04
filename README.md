@@ -49,46 +49,6 @@ Room Database
 
 DataStore is used separately to manage application preferences.
 
-## Project Structure
-
-MyNotes/
-│
-├── app/
-│   └── src/
-│       └── main/
-│           ├── java/com/example/mynotes/
-│           │   │
-│           │   ├── data/
-│           │   │   └── local/
-│           │   │       ├── AppPreferences.kt
-│           │   │       ├── Note.kt
-│           │   │       ├── NoteDao.kt
-│           │   │       ├── NoteDataBase.kt
-│           │   │       └── NoteRepository.kt
-│           │   │
-│           │   ├── navigation/
-│           │   │   └── navigationGraph.kt
-│           │   │
-│           │   ├── screens/
-│           │   │   ├── AddNoteScreen.kt
-│           │   │   ├── Welcome.kt
-│           │   │   └── homeScreen.kt
-│           │   │
-│           │   ├── viewmodel/
-│           │   │   ├── MainViewModel.kt
-│           │   │   └── NoteViewModel.kt
-│           │   │
-│           │   ├── ui/theme/
-│           │   ├── MainActivity.kt
-│           │   └── NotesApp.kt
-│           │
-│           └── AndroidManifest.xml
-│
-├── gradle/
-├── build.gradle.kts
-├── settings.gradle.kts
-└── README.md
-
 ## Getting Started
 
 ### Prerequisites
